@@ -1,5 +1,4 @@
 import { BasePage } from './base.page';
-import { expect } from '@playwright/test';
 
 export class InventoryPage extends BasePage {
     constructor(page) {
